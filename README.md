@@ -1,3 +1,7 @@
 # 公开文档
 
-- [Orca 多机多模型管理指南](orca-multi-machine-guide.md)
+这里放可以公开阅读的文档和指南。
+
+| 文档 | 内容 | 日期 |
+| --- | --- | --- |
+| [Orca 多机多模型管理指南](orca-multi-machine-guide.md) | 用 Orca 把多台电脑和多个模型管起来：配对、建 bot、互相调用、自动化 | 2026-12-08 |
